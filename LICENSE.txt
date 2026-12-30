@@ -1,0 +1,10 @@
+
+## Licencia
+
+PyReverse_Pro_LITE_v1.2, se distribuye bajo GNU General Public License, versión 3
+o posterior (GPL-3.0-or-later). El texto completo está en `LICENSE`.
+
+Copyright (C) 2026 Cristian M. Veliz Cano
+
+Este programa usa PyQt5, distribuido bajo GPLv3 por Riverbank Computing,
+y SymPy, NumPy y matplotlib bajo sus propias licencias permisivas.
